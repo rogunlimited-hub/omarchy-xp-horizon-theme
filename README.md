@@ -16,6 +16,12 @@ Equivalent command: `omarchy theme install https://github.com/rogunlimited-hub/o
 
 The preview is a real 1920×1080 desktop screenshot with a terminal, an editor displaying a theme-palette excerpt, the open Horizon Start menu and the full bottom bar. It shows the **optional, separately installed add-ons**, not what the base theme alone installs. The base theme will not move your bar. Yaru-blue is a separately installed system icon theme, referenced but not bundled.
 
-The optional **[v1.0.0 combined package](https://github.com/rogunlimited-hub/omarchy-xp-horizon-theme/releases/tag/v1.0.0)** is a separate manual installation for Omarchy 4.0.6 / Quickshell 0.3.2 / Hyprland Lua, with four plugins, window styling, screensaver integration and opt-in startup audio. **Choose either the base-theme installation above or the full package from a clean system; do not install the base first and then run the full installer.** It refuses an existing XP Horizon theme path and does not migrate one. The combined archive has its own scoped uninstall and safety checks; ordinary repository-theme installation never executes it. No security filter is bypassed.
+## Optional desktop add-ons
 
-The supplied coast image was generated through a ChatGPT workflow and supplied by Roger; it is not a camera photograph or represented as exclusively owned. Original code/configuration is MIT; covered original media is CC BY 4.0. See `LICENSE`, `LICENSES/CC-BY-4.0.txt`, and `ATTRIBUTION.md`. XP Horizon is independent of Microsoft and is not endorsed by it. The full package is available separately on the [release page](https://github.com/rogunlimited-hub/omarchy-xp-horizon-theme/releases/tag/v1.0.0).
+The **[latest combined package](https://github.com/rogunlimited-hub/omarchy-xp-horizon-theme/releases/latest)** is a separate manual installation with four plugins, window styling, screensaver integration and opt-in startup audio. See its release notes for tested versions and compatibility. **Choose either the base theme above or the full package on a clean system.** The full installer refuses an existing XP Horizon path and does not migrate it. The combined archive has its own scoped uninstaller and safety checks; ordinary repository-theme installation never executes it. No security filter is bypassed.
+
+## Coastal background and licensing
+
+Roger supplied `backgrounds/horizon-coast.webp` following a ChatGPT image-generation workflow. This WebP was resized to 3840×1080 and re-encoded at quality 82 with metadata stripped. It is not a camera photograph or represented as exclusively owned. Screens narrower than 32:9 crop the sides when filling the display.
+
+Original code/configuration is MIT; covered original media is CC BY 4.0. See `LICENSE`, `LICENSES/CC-BY-4.0.txt`, and [attribution and license scope](ATTRIBUTION.md). XP Horizon is independent of Microsoft and is not endorsed by it.
